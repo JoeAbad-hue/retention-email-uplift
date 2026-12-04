@@ -1,0 +1,32 @@
+{
+  "n_customers": 64000,
+  "max_abs_smd": 0.0174235264430208,
+  "best_learner": "S-learner",
+  "models": {
+    "S-learner": {
+      "qini_per_1000": 0.1910656271789257,
+      "corr_with_true_uplift": 0.642861493145181
+    },
+    "T-learner": {
+      "qini_per_1000": 0.16925743680628658,
+      "corr_with_true_uplift": 0.5033519287015901
+    },
+    "Class transformation": {
+      "qini_per_1000": 0.18661338428617585,
+      "corr_with_true_uplift": 0.06328712513133974
+    },
+    "Oracle (true uplift)": {
+      "qini_per_1000": 0.5428485440779051,
+      "corr_with_true_uplift": 1.0
+    }
+  },
+  "best_target_share": 0.35,
+  "profit_all_vs_best_per_100k": [
+    355.00835000223765,
+    2253.264127026524
+  ],
+  "oracle_profit_per_100k": 3132.7775784230475,
+  "share_with_negative_true_uplift": 0.12577639751552794,
+  "share_negative_in_bottom_decile": 0.3951081843838194,
+  "avg_order_value": 112.25390476190476
+}
